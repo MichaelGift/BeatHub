@@ -2,6 +2,23 @@
 
 An offline music player for Android that plays the audio files stored on your device.
 
+## Screenshots
+
+| Library | Now playing | Queue |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/library.png" width="240" alt="Library song list with mini-player"> | <img src="docs/screenshots/nowplaying.png" width="240" alt="Now playing, tinted by the album art"> | <img src="docs/screenshots/queue.png" width="240" alt="Up next queue with played tracks faded"> |
+
+| Playlists | Playlist | Dark theme |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/playlists.png" width="240" alt="Playlist grid"> | <img src="docs/screenshots/playlist.png" width="240" alt="Playlist detail with play and shuffle"> | <img src="docs/screenshots/nowplaying-dark.png" width="240" alt="Now playing in the dark theme"> |
+
+<p align="center">
+  <img src="docs/screenshots/library-dark.png" width="240" alt="Library in the dark theme">
+  <img src="docs/screenshots/landscape.png" width="540" alt="Now playing in landscape">
+</p>
+
+<sub>Tracks and cover art in the screenshots are generated placeholders.</sub>
+
 ## Features
 
 - Library scanned from MediaStore, with search and *All / Playlists / Favorites / Recently played* filters
@@ -89,6 +106,5 @@ Local `assembleRelease` builds still work without these; they're just unsigned.
 
 ## Roadmap
 
-- README screenshots
 - Drag-to-reorder in playlists and the queue
 - Practice tools: A-B looping, tempo change without pitch shift, waveform view
